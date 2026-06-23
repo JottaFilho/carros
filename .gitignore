@@ -1,0 +1,10 @@
+# Ambiente virtual (NUNCA SUBIR)
+venv/
+
+# Configurações locais do seu VS Code atual
+.vscode/
+
+# Arquivos temporários e de cache do Python
+__pycache__/
+*.pyc
+.pytest_cache/
